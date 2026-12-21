@@ -26,7 +26,18 @@ Most of my client work lives in private repos. Here's what it covers:
 - **Odoo ERP builds for SMEs:** custom modules, client portals (FR/EN/ZH), e-signature contract workflows, case pipelines and management dashboards, in sectors from immigration services to aerospace maintenance.
 - **Spec-driven delivery tooling:** a plan → build → evaluate → change workflow with AI agents, pinned to the Odoo 19/20 source and documentation.
 - **Private, local AI document tools:** local OCR, anonymisation and report drafting for professionals handling sensitive files.
-- **Quant research:** portfolio optimisation, volatility models and backtested trading strategies (Python, MQL5).
+
+## What I've built in financial markets
+
+Before ERP work, I spent years building and testing models for the markets. That's where my habit of measuring before deciding comes from.
+
+- **Automated crypto trading bots:** a channel-based strategy coded in Python, backtested and run live in Docker containers on exchange accounts, with drawdown limits and monitoring.
+- **FX research and indicators:** volatility-breakout indicators in MQL4/MQL5, EUR/USD strategy backtests (SMA crossovers, Bollinger/EMA) and a Garman–Kohlhagen FX options pricer.
+- **Machine learning for price series:** LSTM and GRU experiments on EUR/USD daily data.
+- **Moroccan equity research:** efficient frontier and Monte Carlo portfolio optimisation on Casablanca Stock Exchange stocks (2015–2025).
+- **Market-data automation:** a news-headline filter and Discord/Telegram feeds, plus a generator for daily market-outlook PDF reports.
+
+Most of this lives in private repos; the portfolio study is public below.
 
 ## Public projects
 
